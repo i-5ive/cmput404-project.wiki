@@ -1,1 +1,5 @@
-list meeting minutes here
+### Sprint 1:
+* [January 12](https://github.com/i-5ive/cmput404-project/wiki/January-12-Meeting-1) (deciding a name :P)
+
+---
+### Sprint 2:
