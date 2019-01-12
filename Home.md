@@ -1,8 +1,8 @@
 Welcome to our Cmput 404 project wiki!
 
-*Team:*
-Bennett Hreherchuk
-Cole Mackenzie
-Mandy Meindersma
-Chaitali Patel
+**Team:** <br/> 
+Bennett Hreherchuk <br/> 
+Cole Mackenzie <br/> 
+Mandy Meindersma <br/> 
+Chaitali Patel <br/> 
 Adil Malik
