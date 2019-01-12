@@ -5,4 +5,6 @@ We have made a repository and we will email it to Hindle today so part 0 will be
 
 We started reviewing the requirements for the project.
 
-We also put all the requirements into issues
+We also put all the requirements into issues.
+
+You will need one person to approve the pull request for it to be merged in. 
