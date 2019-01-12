@@ -2,7 +2,8 @@
 | --- | --- |
 | <b>Term</b> | <b>Description</b> |
 | User | thing |
-| Admin | thing 2 |
+| Server Admin | thing 2 |
+| Author | thing 3 |
 
 |General Terminology|  |
 | --- | --- |
