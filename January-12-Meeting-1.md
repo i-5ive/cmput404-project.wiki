@@ -4,3 +4,5 @@ Deciding a name:
 We have made a repository and we will email it to Hindle today so part 0 will be complete.
 
 We started reviewing the requirements for the project.
+
+We also put all the requirements into issues
