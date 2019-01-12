@@ -18,3 +18,4 @@
 | friend | Friend another author and they accept the friend request |
 | FOAF | Friend of a friend |
 | server | a host that hosts authors and vouches for them |
+| node | another server |
