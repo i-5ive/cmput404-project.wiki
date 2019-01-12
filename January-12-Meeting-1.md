@@ -9,3 +9,5 @@ We started reviewing the requirements for the project.
 We also put all the requirements into issues.
 
 You will need one person to approve the pull request for it to be merged in. 
+
+We are using django
