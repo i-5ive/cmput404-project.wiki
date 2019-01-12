@@ -1,3 +1,3 @@
-* [Home](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Home) <br/>
-* [Glossary](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Glossary) <br/>
-* [Meeting Minutes](https://github.com/CMPUT401-Find-an-Expert/Find-an-Expert/wiki/Meeting-Minutes) <br/>
+* [Home](https://github.com/i-5ive/cmput404-project/wiki/Home) <br/>
+* [Glossary](https://github.com/i-5ive/cmput404-project/wiki/Glossary) <br/>
+* [Meeting Minutes](https://github.com/i-5ive/cmput404-project/wiki/Meeting-Minutes) <br/>
