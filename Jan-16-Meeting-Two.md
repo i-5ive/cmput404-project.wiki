@@ -1,4 +1,5 @@
-Design Notes
+# Design Notes
+Rounded Edges for everything :) 
 
 # Post View: 
 - Displays your own and friend posts and will have a Show Area: which will let you toggle types of posts to see 
