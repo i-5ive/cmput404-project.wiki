@@ -24,5 +24,9 @@ Rounded Edges for everything :)
 
 
 # Login/Sign Up Page
+- first thing they see
+
+# See drawings here:
+[Documents folder](https://github.com/i-5ive/cmput404-project/tree/master/documents/mock-ups)
 
  
