@@ -1,12 +1,12 @@
-F17-23: 50% Done 
+# Timeline 
+F17-23: Try to be 50% Done 
 
+1. 10 Issues - F3-F9
+2. 20 Issues - F17-23
+3. 30 Issues - M3-M9
+4. 40 Issues - M10-16
 
-10 Issues - F3-F9
-20 Issues - F17-23
-30 Issues - M3-M9
-40 Issues - M10-16
-
-
+# Reminders
 * TestCafe for Integration Testing 
 * Travis CI setup
 * Karma
