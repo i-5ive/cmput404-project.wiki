@@ -3,7 +3,7 @@ prep:
 * weeb server?
 * local? not prod?
 * release something to prod?
-* go through the posts
+* go through the posts and users to make them pg and look good lol
 
 Things to go through:
 * create new user
