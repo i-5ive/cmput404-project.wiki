@@ -13,6 +13,7 @@ Cole
 * Create new post w/ visibility to public
 * Edit newly created post
 * View a post
+* Also delete this newly created post
 
 Mandy
 * Login using your account 
