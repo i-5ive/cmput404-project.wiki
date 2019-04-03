@@ -8,14 +8,14 @@ prep:
 Things to go through:
 * create new user
 * approve them (show we can delete them too but do not actually do it)
-* view local posts (broken?)
+* view local posts
 * view remote posts
 * edit profile and add github
-* make post WITH IMAGE (this still works right? lol) to show to freinds
-* view that post by itself (broken?)
+* make post WITH IMAGE to show to freinds
+* view that post by itself
 * view that post from a friend
 * make post to show to foaf WITH MARKDOWN
 * view that post from foaf
-* friend request someone (broken?)
+* friend request someone
 * view other servers posts
 * comment on other servers posts
