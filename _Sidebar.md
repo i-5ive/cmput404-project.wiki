@@ -2,3 +2,4 @@
 * [Glossary](https://github.com/i-5ive/cmput404-project/wiki/Glossary) <br/>
 * [Meeting Minutes](https://github.com/i-5ive/cmput404-project/wiki/Meeting-Minutes) <br/>
 * [Demo](https://github.com/i-5ive/cmput404-project/wiki/Demo) <br/>
+* [Logins](https://github.com/i-5ive/cmput404-project/wiki/Logins) <br/>
