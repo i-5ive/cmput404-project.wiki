@@ -1,9 +1,8 @@
 # Demo Itinerary:
-prep:
-* weeb server?
-* local? not prod?
-* release something to prod?
-* go through the posts and users to make them pg and look good lol
+prep: </br>
+- [x] switch to weeb server </br>
+- [x] release something to prod </br>
+- [x] go through the posts and users to make them pg and look good lol </br>
 
 Things to go through:
 * create new user
