@@ -24,9 +24,9 @@ We tried to make our site easy to navigate. You shouldn't have a problem complet
 * As an author, posts I create be private to another author
     * see the drop down menu when creating a post
 * As an author, posts I create be private to my friends
-    * see the drop down menu when creating a post. For the user to see this it will not show up in their feed, they will have to go to that friends profile and view the post there
+    * see the drop down menu when creating a post. For the user to see this it will show up in their feed and they can also see it in that friends profile
 * As an author, posts I create be private to friends of friends
-    * see the drop down menu when creating a post. For the user to see this it will not show up in their feed, they will have to go to that FOAF's profile and view the post there
+    * see the drop down menu when creating a post. For the user to see this it will show up in their feed and they can also see it in that FOAF's profile
 * As an author, posts I create be private to only friends on my host
     * see the drop down menu when creating a post
 * As an author, posts I create can be public
