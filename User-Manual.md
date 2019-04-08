@@ -73,10 +73,13 @@ We tried to make our site easy to navigate. You shouldn't have a problem complet
     * There is a notification icon at the top which will notify you when you have a friend request
 * As an author I should be able to browse the public posts of everyone
     * you can do this in our various tabs
-As an author I should be able to browse the posts of others depending on my status
-As a server admin, I want to be able to add nodes to share with
-As a server admin, I want to be able to remove nodes and stop sharing with them.
-As a server admin, I can limit nodes connecting to me via authentication.
-As a server admin, node to node connections can be authenticated with HTTP Basic Auth
-As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
-As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+* As an author I should be able to browse the posts of others depending on my status
+* As a server admin, I want to be able to add nodes to share with
+    * you can do this by interacting with the servers model in the django admin site
+* As a server admin, I want to be able to remove nodes and stop sharing with them.
+    * you can do this by interacting with the servers model in the django admin site
+* As a server admin, I can limit nodes connecting to me via authentication.
+* As a server admin, node to node connections can be authenticated with HTTP Basic Auth
+* As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
+* As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+    * there is a checkbox to do this when you are creating a post
