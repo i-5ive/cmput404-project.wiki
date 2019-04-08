@@ -1,1 +1,1 @@
-Check out our API documentation [here](https://weeb-tears.herokuapp.com/docs/)!
+Check out our API documentation: https://weeb-tears.herokuapp.com/docs/
