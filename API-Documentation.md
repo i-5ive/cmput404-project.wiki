@@ -499,3 +499,33 @@ Response:
     "message":"Friend request sent"
 }
 ```
+
+### /unfollow/
+POST: Stop following the specified author  
+Request Body:  
+```http
+{
+    "author":{
+        "id":"https://weeb-tears.herokuapp.com/author/605e8479-f09b-44b2-9115-02ab225fcf3f",
+        "host":"https://weeb-tears.herokuapp.com",
+        "displayName":"adil",
+        "url":"https://weeb-tears.herokuapp.com/author/605e8479-f09b-44b2-9115-02ab225fcf3f"
+    },
+    "requester":{
+        "url":"https://radiant-savannah-77591.herokuapp.com/author/54af9670-2868-4c21-a909-ff53417f2385",
+        "id":"https://radiant-savannah-77591.herokuapp.com/author/54af9670-2868-4c21-a909-ff53417f2385",
+        "displayName":"test1_radiant",
+        "host":"https://radiant-savannah-77591.herokuapp.com"
+    },
+    "query":"unfollow"
+}
+```
+
+Response:
+```http
+{
+    "query":"unfollow",
+    "success":true,
+    "message":"The author was unfollowed successfully"
+}
+```
