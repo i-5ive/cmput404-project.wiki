@@ -6,7 +6,7 @@
   - Posts: [https://weeb-tears.herokuapp.com/posts/](https://weeb-tears.herokuapp.com/posts/)
 
 ## Descriptions
-Due to the horrible documentation surrounding the `coreapi` package, none of us know how to edit some of the information on the documentation page, so in place of that, here is some specific endpoints and their documentation. This is more for `POST` and `PUT` operations since they require detailed input.
+Due to the horrible documentation surrounding the `coreAPI` package, none of us know how to edit some of the information on the documentation page, so in place of that, here is some specific endpoints and their documentation. This is more for `POST` and `PUT` operations since they require detailed input.
 
 ### `/posts/`
 
