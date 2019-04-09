@@ -28,6 +28,26 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 
 ```
 
+### `/posts/<pk>/update`
+
+#### Update a Post
+```http
+POST /posts/3554530f-d895-4713-ab32-805910e78093/update/
+Accept: application/json, text/plain, */*
+Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
+
+{
+	"title": "New Post Title",
+	"content": "new post content",
+	"contentType": "text/plain",
+	"description": "this is the post desctiption",
+	"categories": ["text"],
+	"visibility": "PRIVATE",
+	"author": "31f3c5b9-47ae-432f-8cf7-74897737bbf2",
+	"unlisted": false
+}
+```
+
 ### `/author/external/`
 
 Get an external authors profile
@@ -56,7 +76,7 @@ X-Frame-Options: SAMEORIGIN
 }
 ```
 
-### /author/unfollow/
+### `/author/unfollow/`
 
 Unfollow an author
 
