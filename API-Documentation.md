@@ -218,3 +218,61 @@ GET: Gets the specified author's profile
     "bio": "A bio description"
 }
 ```
+
+### `/author/:id/followed/`
+GET: Lists all users that the specified author is following    
+
+```http
+{
+    "query": "listFollowed",
+    "followed": [
+        {
+            "id": "https://cmput404w19-web-project.herokuapp.com/author/8638d68b-052b-469a-a47c-f6d8868a358f",
+            "host": "https://cmput404w19-web-project.herokuapp.com",
+            "url": "https://cmput404w19-web-project.herokuapp.com/author/8638d68b-052b-469a-a47c-f6d8868a358f",
+            "displayName": "fredsuxx"
+        },
+        {
+            "id": "https://cmput404w19-web-project.herokuapp.com/author/f5e881bb-5ffb-498b-a1ce-9dff72fbde48",
+            "host": "https://cmput404w19-web-project.herokuapp.com",
+            "url": "https://cmput404w19-web-project.herokuapp.com/author/f5e881bb-5ffb-498b-a1ce-9dff72fbde48",
+            "displayName": "rfsh"
+        },
+        {
+            "id": "https://weeb-tears.herokuapp.com/author/8bda1c44-01e4-41d8-a14d-457a0a5ff4b5",
+            "host": "https://weeb-tears.herokuapp.com",
+            "url": "https://weeb-tears.herokuapp.com/author/8bda1c44-01e4-41d8-a14d-457a0a5ff4b5",
+            "displayName": "coleiswrongabouthowfriendswork"
+        }
+    ]
+}
+```
+
+### `/author/:id/followers/`
+GET: Lists all users that the specified author is followed by  
+
+```http
+{
+    "query": "listFollowing",
+    "followers": [
+        {
+            "id": "https://cmput404-front.herokuapp.com/author/41",
+            "host": "https://cmput404-front.herokuapp.com/api",
+            "url": "https://cmput404-front.herokuapp.com/author/41",
+            "displayName": "Michael Lin"
+        },
+        {
+            "id": "https://weeb-tears.herokuapp.com/author/8bda1c44-01e4-41d8-a14d-457a0a5ff4b5",
+            "host": "https://weeb-tears.herokuapp.com",
+            "url": "https://weeb-tears.herokuapp.com/author/8bda1c44-01e4-41d8-a14d-457a0a5ff4b5",
+            "displayName": "coleiswrongabouthowfriendswork"
+        },
+        {
+            "id": "https://weeb-tears.herokuapp.com/author/da8d3365-664a-4548-890d-351c02ebb6e2",
+            "host": "https://weeb-tears.herokuapp.com",
+            "url": "https://weeb-tears.herokuapp.com/author/da8d3365-664a-4548-890d-351c02ebb6e2",
+            "displayName": "worldtraveller"
+        }
+    ]
+}
+```
