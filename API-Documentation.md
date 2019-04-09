@@ -425,10 +425,47 @@ Request Body:
 }
 ```
 
+Response Body
 ```http
 {
     "message":"Your response has been recorded",
     "success":true,
     "query":"friendrequest"
+}
+```
+
+### /author/<id>/friends/
+GET: Gets all of this author's friends  
+```http
+{
+    "query": "friends",
+    "authors": [
+        "https://weeb-tears.herokuapp.com/author/8bda1c44-01e4-41d8-a14d-457a0a5ff4b5"
+    ]
+}
+```
+
+POST: Checks whether this author is friends with any in the array specified in the request body  
+Request Body  
+```http
+{
+	"query":"friends",
+	"author":"<authorid>",
+	"authors": [
+	    "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+	    "http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891"
+  	]
+}
+```
+
+Response
+```http
+{
+	"query":"friends",
+ 	"author":"<authorid>",
+	"authors": [
+	    "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+            "http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891",
+  	]
 }
 ```
