@@ -76,6 +76,45 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 }
 ```
 
+### `/author/`
+GET: Gets a list of all active authors  
+Query Parameters:  
+- page: A page number within the paginated result set.
+
+```http
+{
+    "count": 2,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": "7db5f471-5aba-471a-9824-150e5927a38d",
+            "github": null,
+            "bio": null,
+            "user": {
+                "id": 27,
+                "username": "Team14-Prod-User",
+                "email": "",
+                "first_name": "",
+                "last_name": ""
+            }
+        },
+        {
+            "id": "a7587bb0-1f12-47ba-8399-44de7f3836ba",
+            "github": null,
+            "bio": null,
+            "user": {
+                "id": 28,
+                "username": "scream",
+                "email": "",
+                "first_name": "",
+                "last_name": ""
+            }
+        }
+    ]
+}
+```
+
 ### `/author/external/`
 
 Get an external authors profile
@@ -115,5 +154,67 @@ curl -XPOST -a bhart:password https://weeb-tears.herokuapp.com/unfollow/ -d '{"a
     "query" : "unfollow",
     "success" : true,
     "message" : "The author was unfollowed successfully"
+}
+```
+
+### `/author/posts/`
+GET: Gets a list of posts visible to the currently authenticated author  
+Query Parameters:  
+- page: A page number within the paginated results set
+- size: The page size
+
+```http
+{
+    "query": "posts",
+    "count": 1,
+    "size": 25,
+    "posts": [
+        {
+            "title": "cole is ok i guess",
+            "source": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790",
+            "origin": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790",
+            "description": ".",
+            "contentType": "text/plain",
+            "content": ".",
+            "author": {
+                "host": "https://weeb-tears.herokuapp.com",
+                "url": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "id": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "displayName": "elonmusk"
+            },
+            "categories": [],
+            "count": 0,
+            "size": 5,
+            "next": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790/comments",
+            "comments": [],
+            "published": "2019-04-09T02:09:06.600387Z",
+            "id": "69333b25-0a51-4ec4-81f9-26f741127790",
+            "visibility": "PUBLIC",
+            "visibleTo": [],
+            "unlisted": false,
+            "images": []
+        }
+    ]
+}
+```
+
+### `/author/:id/`
+GET: Gets the specified author's profile  
+
+```http
+{
+    "id": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+    "host": "https://weeb-tears.herokuapp.com",
+    "displayName": "elonmusk",
+    "url": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+    "friends": [
+        {
+            "id": "https://weeb-tears.herokuapp.com/author/8bda1c44-01e4-41d8-a14d-457a0a5ff4b5",
+            "host": "https://weeb-tears.herokuapp.com",
+            "url": "https://weeb-tears.herokuapp.com/author/8bda1c44-01e4-41d8-a14d-457a0a5ff4b5",
+            "displayName": "coleiswrongabouthowfriendswork"
+        }
+    ],
+    "bio": "A bio description"
 }
 ```
