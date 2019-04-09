@@ -550,3 +550,25 @@ Response:
     "userId":"605e8479-f09b-44b2-9115-02ab225fcf3f"
 }
 ```
+
+### /users/
+POST: Register for a new account  
+Request Body:  
+```http
+{
+    "username":"yeet",
+    "password":"yaw",
+    "email":""
+}
+```
+
+Response:
+```http
+{
+    "id":32,
+    "username":"yeet",
+    "email":"",
+    "first_name":"",
+    "last_name":""
+}
+```
