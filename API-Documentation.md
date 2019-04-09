@@ -48,6 +48,33 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 }
 ```
 
+### `/posts/<pk>/comments/`
+
+Add a comment to a post
+
+```http
+POST /posts/3554530f-d895-4713-ab32-805910e78093/comments/
+Accept: application/json, text/plain, */*
+Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
+
+{
+	"comment": {
+		"comment": "This is some comment text",
+		"author": {
+			"id": "https://weeb-tears.herokuapp.com/author/31f3c5b9-47ae-432f-8cf7-74897737bbf2",
+			"host": "https://weeb-tears.herokuapp.com",
+			"displayName": "cdmacken",
+			"url": "https://weeb-tears.herokuapp.com/author/31f3c5b9-47ae-432f-8cf7-74897737bbf2"
+		},
+		"contentType": "text/plain",
+		"post": "https://weeb-tears.herokuapp.com/posts/3554530f-d895-4713-ab32-805910e78093",
+		"published": "2019-04-09T04:03:51.387Z",
+		"id": "1"
+	},
+	"query": "addComment"
+}
+```
+
 ### `/author/external/`
 
 Get an external authors profile
