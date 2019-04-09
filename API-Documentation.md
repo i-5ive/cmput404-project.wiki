@@ -529,3 +529,24 @@ Response:
     "message":"The author was unfollowed successfully"
 }
 ```
+
+### /login/
+POST: Log in to the application as a user  
+Request Body:  
+```http
+{
+    "query":"login",
+    "username":"adil",
+    "password":"a"
+}
+```
+
+Response:
+```http
+{
+    "query":"login",
+    "success":true,
+    "message":"You have been signed in successfully",
+    "userId":"605e8479-f09b-44b2-9115-02ab225fcf3f"
+}
+```
