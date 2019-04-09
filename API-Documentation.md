@@ -394,3 +394,17 @@ Query Parameters:
     ]
 }
 ```
+
+### /author/<id>/update/
+POST: Updates the author's profile details
+Request Body
+```
+{
+    "firstName":"Adil",
+    "lastName":"",
+    "github":"https://github.com/amalik2",
+    "email":"",
+    "bio":"",
+    "displayName":"adil",
+}
+```
