@@ -288,5 +288,9 @@ Example Body
 
 Response
 ```http
-{"isFollowingUser":false,"isOtherFollowing":true,"isOtherFriendRequest":true}
+{
+    "isFollowingUser":false,
+    "isOtherFollowing":true,
+    "isOtherFriendRequest":true
+}
 ```
