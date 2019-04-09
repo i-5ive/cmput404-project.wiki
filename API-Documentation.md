@@ -10,7 +10,7 @@ Due to the horrible documentation surrounding the `coreAPI` package, none of us 
 
 ### `/posts/`
 
-#### Create a new post
+#### POST: Create a new post
 ```http
 POST /posts/
 Accept: application/json, text/plain, */*
@@ -27,6 +27,46 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 	"unlisted": false
 }
 
+```
+
+#### GET: Gets all public posts on the server
+Query Parameters:  
+- page: A page number within the paginated results set
+- size: The page size
+```http
+{
+    "posts": [
+        {
+            "title": "cole is ok i guess",
+            "source": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790",
+            "origin": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790",
+            "description": ".",
+            "contentType": "text/plain",
+            "content": ".",
+            "author": {
+                "host": "https://weeb-tears.herokuapp.com",
+                "url": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "id": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "displayName": "elonmusk"
+            },
+            "categories": [],
+            "count": 0,
+            "size": 5,
+            "next": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790/comments",
+            "comments": [],
+            "published": "2019-04-09T02:09:06.600387Z",
+            "id": "69333b25-0a51-4ec4-81f9-26f741127790",
+            "visibility": "PUBLIC",
+            "visibleTo": [],
+            "unlisted": false,
+            "images": []
+        }
+    ],
+    "query": "posts",
+    "count": 1,
+    "size": 5,
+    "next": "https://weeb-tears.herokuapp.com/posts/?page=1"
+}
 ```
 
 ### `/posts/:pid/update`
