@@ -276,3 +276,17 @@ GET: Lists all users that the specified author is followed by
     ]
 }
 ```
+
+### /author/{id}/follows/
+POST: Gets whether the author follows the one specified in the request body  
+Example Body  
+```http
+{
+    "author": "e99a797b-3d1e-4755-857a-59bfe87f0f6c"
+}
+```
+
+Response
+```http
+{"isFollowingUser":false,"isOtherFollowing":true,"isOtherFriendRequest":true}
+```
