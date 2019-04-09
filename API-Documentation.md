@@ -5,8 +5,28 @@
   - Author: [https://weeb-tears.herokuapp.com/author/](https://weeb-tears.herokuapp.com/author/)
   - Posts: [https://weeb-tears.herokuapp.com/posts/](https://weeb-tears.herokuapp.com/posts/)
 
-Do to the horrible documentation surrounding the `coreapi` package, none of us know how to edit some of the information on the documentation page, so in place of that, here is some specific endpoints and their documentation.
+Do to the horrible documentation surrounding the `coreapi` package, none of us know how to edit some of the information on the documentation page, so in place of that, here is some specific endpoints and their documentation. This is more for `POST` and `PUT` operations since they require detailed input.
 
+### `/posts/`
+
+#### Create a new post
+```http
+POST /posts/
+Accept: application/json, text/plain, */*
+Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
+
+{
+	"title": "New Post Title",
+	"content": "this is the post content",
+	"contentType": "text/plain",
+	"description": "this is the post desctiption",
+	"categories": ["text"],
+	"visibility": "PRIVATE",
+	"author": "31f3c5b9-47ae-432f-8cf7-74897737bbf2",
+	"unlisted": false
+}
+
+```
 
 ### `/author/external/`
 
