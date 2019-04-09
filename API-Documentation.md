@@ -198,7 +198,7 @@ Query Parameters:
 }
 ```
 
-### `/author/:id/`
+### `/author/<id>/`
 GET: Gets the specified author's profile  
 
 ```http
@@ -219,7 +219,7 @@ GET: Gets the specified author's profile
 }
 ```
 
-### `/author/:id/followed/`
+### `/author/<id>/followed/`
 GET: Lists all users that the specified author is following    
 
 ```http
@@ -248,7 +248,7 @@ GET: Lists all users that the specified author is following
 }
 ```
 
-### `/author/:id/followers/`
+### `/author/<id>/followers/`
 GET: Lists all users that the specified author is followed by  
 
 ```http
@@ -277,7 +277,7 @@ GET: Lists all users that the specified author is followed by
 }
 ```
 
-### /author/{id}/follows/
+### /author/<id>/follows/
 POST: Gets whether the author follows the one specified in the request body  
 Example Body  
 ```http
@@ -292,5 +292,105 @@ Response
     "isFollowingUser":false,
     "isOtherFollowing":true,
     "isOtherFriendRequest":true
+}
+```
+
+### /author/<id>/friendrequests/
+GET: Gets all friend requests the specified author has  
+```http
+[
+    {
+        "id": "https://cmput404-front.herokuapp.com/author/41",
+        "host": "https://cmput404-front.herokuapp.com/api",
+        "url": "https://cmput404-front.herokuapp.com/author/41",
+        "displayName": "Michael Lin"
+    },
+    {
+        "id": "https://weeb-tears.herokuapp.com/author/da8d3365-664a-4548-890d-351c02ebb6e2",
+        "host": "https://weeb-tears.herokuapp.com",
+        "url": "https://weeb-tears.herokuapp.com/author/da8d3365-664a-4548-890d-351c02ebb6e2",
+        "displayName": "worldtraveller"
+    }
+]
+```
+
+### /author/<id>/friends/<other_user>/
+GET: Gets whether the first author is friends with the second one  
+
+```http
+{
+    "query": "friends",
+    "authors": [
+        "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+        "https://weeb-tears.herokuapp.com/author/a"
+    ],
+    "friends": false
+}
+```
+
+### /author/<id>/posts/
+GET: Gets all posts made by the specified author visible to the currently authenticated one  
+Query Parameters:  
+- page: A page number within the paginated results set
+- size: The page size
+```http
+
+    "query": "posts",
+    "count": 2,
+    "size": 25,
+    "posts": [
+        {
+            "title": "cole is ok i guess",
+            "source": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790",
+            "origin": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790",
+            "description": ".",
+            "contentType": "text/plain",
+            "content": ".",
+            "author": {
+                "host": "https://weeb-tears.herokuapp.com",
+                "url": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "id": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "displayName": "elonmusk"
+            },
+            "categories": [],
+            "count": 0,
+            "size": 5,
+            "next": "https://weeb-tears.herokuapp.com/posts/69333b25-0a51-4ec4-81f9-26f741127790/comments",
+            "comments": [],
+            "published": "2019-04-09T02:09:06.600387Z",
+            "id": "69333b25-0a51-4ec4-81f9-26f741127790",
+            "visibility": "PUBLIC",
+            "visibleTo": [],
+            "unlisted": false,
+            "images": []
+        },
+        {
+            "title": "Dropped a new single 🔥",
+            "source": "https://weeb-tears.herokuapp.com/posts/357cbd66-4410-4df0-b0d4-983bcc16f9aa",
+            "origin": "https://weeb-tears.herokuapp.com/posts/357cbd66-4410-4df0-b0d4-983bcc16f9aa",
+            "description": "",
+            "contentType": "text/markdown",
+            "content": "Dropped my latest hit today.\n\n[RIP Harambe](https://www.youtube.com/watch?v=Z1U2x63aERw)",
+            "author": {
+                "host": "https://weeb-tears.herokuapp.com",
+                "url": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "id": "https://weeb-tears.herokuapp.com/author/e99a797b-3d1e-4755-857a-59bfe87f0f6c",
+                "displayName": "elonmusk"
+            },
+            "categories": [
+                "rap"
+            ],
+            "count": 0,
+            "size": 5,
+            "next": "https://weeb-tears.herokuapp.com/posts/357cbd66-4410-4df0-b0d4-983bcc16f9aa/comments",
+            "comments": [],
+            "published": "2019-04-03T16:42:04.803890Z",
+            "id": "357cbd66-4410-4df0-b0d4-983bcc16f9aa",
+            "visibility": "PUBLIC",
+            "visibleTo": [],
+            "unlisted": false,
+            "images": []
+        }
+    ]
 }
 ```
