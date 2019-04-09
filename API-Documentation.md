@@ -5,7 +5,8 @@
   - Author: [https://weeb-tears.herokuapp.com/author/](https://weeb-tears.herokuapp.com/author/)
   - Posts: [https://weeb-tears.herokuapp.com/posts/](https://weeb-tears.herokuapp.com/posts/)
 
-Do to the horrible documentation surrounding the `coreapi` package, none of us know how to edit some of the information on the documentation page, so in place of that, here is some specific endpoints and their documentation. This is more for `POST` and `PUT` operations since they require detailed input.
+## Descriptions
+Due to the horrible documentation surrounding the `coreapi` package, none of us know how to edit some of the information on the documentation page, so in place of that, here is some specific endpoints and their documentation. This is more for `POST` and `PUT` operations since they require detailed input.
 
 ### `/posts/`
 
@@ -28,7 +29,7 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 
 ```
 
-### `/posts/<pk>/update`
+### `/posts/<pid>/update`
 
 #### Update a Post
 ```http
@@ -48,7 +49,7 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 }
 ```
 
-### `/posts/<pk>/comments/`
+### `/posts/<pid>/comments/`
 
 Add a comment to a post
 
