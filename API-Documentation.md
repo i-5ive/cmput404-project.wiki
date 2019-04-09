@@ -450,7 +450,7 @@ Request Body
 ```http
 {
 	"query":"friends",
-	"author":"<authorid>",
+	"author":":id",
 	"authors": [
 	    "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
 	    "http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891"
@@ -462,7 +462,7 @@ Response
 ```http
 {
 	"query":"friends",
- 	"author":"<authorid>",
+ 	"author":":id",
 	"authors": [
 	    "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
             "http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891",
