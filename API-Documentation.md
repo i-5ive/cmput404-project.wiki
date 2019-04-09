@@ -4,6 +4,9 @@ Do to the horrible documentation surrounding the `coreapi` package, none of us k
 
 
 ### `/author/external/`
+
+Get an external authors profile
+
 ```http
 http -a bhart:password GET https://weeb-tears.herokuapp.com/author/external/\?authorUrl\=https://cmput404w19-web-project.herokuapp.com/author/8638d68b-052b-469a-a47c-f6d8868a358f/
 HTTP/1.1 200 OK
@@ -29,6 +32,9 @@ X-Frame-Options: SAMEORIGIN
 ```
 
 ### /author/unfollow/
+
+Unfollow an author
+
 ```http
 curl -XPOST -a bhart:password https://weeb-tears.herokuapp.com/unfollow/ -d '{"author":{"url":"https://cmput404-front.herokuapp.com/author/41","id":"https://cmput404-front.herokuapp.com/author/41","displayName":"Michael Lin","host":"https://cmput404-front.herokuapp.com"},"requester":{"id":"https://weeb-tears.herokuapp.com/author/31f3c5b9-47ae-432f-8cf7-74897737bbf2","host":"https://weeb-tears.herokuapp.com","displayName":"cdmacken","url":"https://weeb-tears.herokuapp.com/author/31f3c5b9-47ae-432f-8cf7-74897737bbf2"},"query":"unfollow"}'
 
