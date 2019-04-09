@@ -398,7 +398,7 @@ Query Parameters:
 ### /author/<id>/update/
 POST: Updates the author's profile details
 Request Body
-```
+```http
 {
     "firstName":"Adil",
     "lastName":"",
@@ -406,5 +406,29 @@ Request Body
     "email":"",
     "bio":"",
     "displayName":"adil",
+}
+```
+
+### /author/<id>/friendrequests/respond/
+POST: Respond to a pending friend request
+Request Body:
+```http
+{
+    "query":"friendResponse",
+    "approve":true,
+    "friend":{
+        "id":"https://weeb-tears.herokuapp.com/author/f3c0f2f9-d15e-485a-ba29-3b31944fc765",
+        "host":"https://weeb-tears.herokuapp.com",
+        "url":"https://weeb-tears.herokuapp.com/author/f3c0f2f9-d15e-485a-ba29-3b31944fc765",
+        "displayName":"Meinders"
+    }
+}
+```
+
+```http
+{
+    "message":"Your response has been recorded",
+    "success":true,
+    "query":"friendrequest"
 }
 ```
