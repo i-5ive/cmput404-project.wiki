@@ -29,7 +29,7 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 
 ```
 
-### `/posts/<pid>/update`
+### `/posts/:pid/update`
 
 #### Update a Post
 ```http
@@ -49,7 +49,7 @@ Authorization: Basic Y2RtYWNrZW46cXdlcXdlcXdlcXdl
 }
 ```
 
-### `/posts/<pid>/comments/`
+### `/posts/:pid/comments/`
 
 Add a comment to a post
 
@@ -198,7 +198,7 @@ Query Parameters:
 }
 ```
 
-### `/author/<id>/`
+### `/author/:id/`
 GET: Gets the specified author's profile  
 
 ```http
@@ -219,7 +219,7 @@ GET: Gets the specified author's profile
 }
 ```
 
-### `/author/<id>/followed/`
+### `/author/:id/followed/`
 GET: Lists all users that the specified author is following    
 
 ```http
@@ -248,7 +248,7 @@ GET: Lists all users that the specified author is following
 }
 ```
 
-### `/author/<id>/followers/`
+### `/author/:id/followers/`
 GET: Lists all users that the specified author is followed by  
 
 ```http
@@ -277,7 +277,7 @@ GET: Lists all users that the specified author is followed by
 }
 ```
 
-### /author/<id>/follows/
+### /author/:id/follows/
 POST: Gets whether the author follows the one specified in the request body  
 Example Body  
 ```http
@@ -295,7 +295,7 @@ Response
 }
 ```
 
-### /author/<id>/friendrequests/
+### /author/:id/friendrequests/
 GET: Gets all friend requests the specified author has  
 ```http
 [
@@ -314,7 +314,7 @@ GET: Gets all friend requests the specified author has
 ]
 ```
 
-### /author/<id>/friends/<other_user>/
+### /author/:id/friends/<other_user>/
 GET: Gets whether the first author is friends with the second one  
 
 ```http
@@ -328,7 +328,7 @@ GET: Gets whether the first author is friends with the second one
 }
 ```
 
-### /author/<id>/posts/
+### /author/:id/posts/
 GET: Gets all posts made by the specified author visible to the currently authenticated one  
 Query Parameters:  
 - page: A page number within the paginated results set
@@ -395,7 +395,7 @@ Query Parameters:
 }
 ```
 
-### /author/<id>/update/
+### /author/:id/update/
 POST: Updates the author's profile details
 Request Body
 ```http
@@ -409,7 +409,7 @@ Request Body
 }
 ```
 
-### /author/<id>/friendrequests/respond/
+### /author/:id/friendrequests/respond/
 POST: Respond to a pending friend request
 Request Body:
 ```http
@@ -434,7 +434,7 @@ Response Body
 }
 ```
 
-### /author/<id>/friends/
+### /author/:id/friends/
 GET: Gets all of this author's friends  
 ```http
 {
